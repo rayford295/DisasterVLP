@@ -70,4 +70,4 @@ Presented at the **32nd International Cartographic Conference (ICC 2025)**, Vanc
 ## Contact
 
 **Yifan Yang** — Department of Geography, Texas A&M University
-[yyang295@tamu.edu](mailto:yyang295@tamu.edu) · [rayford295.github.io](https://rayford295.github.io)
+[yyf990925@gmail.com](mailto:yyf990925@gmail.com) · [rayford295.github.io](https://rayford295.github.io)

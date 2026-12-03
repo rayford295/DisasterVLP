@@ -47,4 +47,4 @@ Users are encouraged to run the notebooks in a controlled environment to reprodu
 For questions regarding baseline implementation details or experimental setup, please contact:
 
 **Yifan Yang**  
-Email: yyang295@tamu.edu
+Email: yyf990925@gmail.com

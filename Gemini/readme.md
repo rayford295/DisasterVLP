@@ -50,5 +50,5 @@ Insights from this module inform:
 For questions regarding Gemini-based experiments or prompt design, please contact:
 
 **Yifan Yang**  
-Email: yyang295@tamu.edu
+Email: yyf990925@gmail.com
 
