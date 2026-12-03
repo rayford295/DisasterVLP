@@ -59,7 +59,9 @@ Presented at the **32nd International Cartographic Conference (ICC 2025)**, Vanc
   volume  = {10},
   pages   = {310},
   year    = {2025},
-  doi     = {10.5194/ica-abs-10-310-2025}
+  publisher = {Copernicus GmbH},
+  doi     = {10.5194/ica-abs-10-310-2025},
+  url     = {https://doi.org/10.5194/ica-abs-10-310-2025}
 }
 ```
 
